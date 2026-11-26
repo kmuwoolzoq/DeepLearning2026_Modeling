@@ -1,0 +1,12 @@
+{
+  "model_name": "Qwen/Qwen3-4B",
+  "quantitative_total": 130,
+  "qualitative_total": 105,
+  "mcq_count": 96,
+  "constructed_response_count": 34,
+  "base_mcq_accuracy": 0.5520833333333334,
+  "finetuned_mcq_accuracy": 0.5729166666666666,
+  "enable_thinking": false,
+  "do_sample": false,
+  "seed": 42
+}

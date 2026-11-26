@@ -1,0 +1,18 @@
+{
+  "model_name": "Qwen/Qwen3-4B",
+  "best_learning_rate": 0.0002,
+  "num_train_epochs": 1,
+  "train_size": 79996,
+  "validation_size": 9895,
+  "max_length": 640,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "best_checkpoint": "/home/work/DeepLearning02/DeepLearning2026/outputs/final/qwen3_4b_lora/checkpoint-5000",
+  "best_eval_loss": 0.9493563175201416,
+  "pre_eval_loss": 2.2355520725250244,
+  "post_eval_loss": 0.9493563175201416,
+  "train_runtime": 38710.5199,
+  "train_samples_per_second": 2.067,
+  "seed": 42
+}

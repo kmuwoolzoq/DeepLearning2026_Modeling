@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environment
+.venv/
+
+# Model / checkpoints
+checkpoints/
+outputs/final/qwen3_4b_lora/checkpoint-*/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Large / private datasets
+data/train/
+data/validation/
+
+# Evaluation questions
+data/evaluation/
+
+# Cache
+.cache/
+huggingface/
+wandb/
+
+# OS / editor
+.DS_Store
+.vscode/
+
+
+outputs/debug/**/checkpoint-*/
+outputs/final/**/checkpoint-*/

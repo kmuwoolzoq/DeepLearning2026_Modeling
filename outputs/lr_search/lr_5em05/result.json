@@ -1,0 +1,7 @@
+{
+  "learning_rate": 5e-05,
+  "train_loss": 1.1564816558837892,
+  "eval_loss": 1.102410078048706,
+  "train_runtime": 9422.3712,
+  "train_samples_per_second": 2.123
+}

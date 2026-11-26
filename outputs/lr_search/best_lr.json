@@ -1,0 +1,9 @@
+{
+  "best_learning_rate": 0.0002,
+  "best_eval_loss": 1.0421369075775146,
+  "selection_metric": "eval_loss",
+  "train_subset_size": 20000,
+  "validation_subset_size": 2000,
+  "num_train_epochs": 1,
+  "seed": 42
+}
