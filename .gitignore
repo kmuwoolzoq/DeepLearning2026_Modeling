@@ -1,35 +1,41 @@
 # Python
 __pycache__/
-*.pyc
+*.py[cod]
 .ipynb_checkpoints/
+.pytest_cache/
 
 # Virtual environment
 .venv/
+venv/
 
-# Model / checkpoints
+# Training checkpoints
 checkpoints/
-outputs/final/qwen3_4b_lora/checkpoint-*/
-*.safetensors
-*.bin
-*.pt
-*.pth
+checkpoint-*/
 
-# Large / private datasets
-data/train/
-data/validation/
-
-# Evaluation questions
-data/evaluation/
+# Debug model weights
+outputs/debug/**/*.safetensors
+outputs/debug/**/*.bin
+outputs/debug/**/*.pt
+outputs/debug/**/*.pth
 
 # Cache
 .cache/
 huggingface/
 wandb/
+offload/
 
 # OS / editor
 .DS_Store
+Thumbs.db
 .vscode/
+.idea/
 
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
 
-outputs/debug/**/checkpoint-*/
-outputs/final/**/checkpoint-*/
+# Temporary files
+*.tmp

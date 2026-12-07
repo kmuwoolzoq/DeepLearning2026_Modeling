@@ -1,0 +1,6 @@
+transformers==4.57.1
+peft==0.17.1
+accelerate>=1.10.1
+sentence-transformers>=5.1,<6
+faiss-cpu>=1.8,<2
+numpy>=1.26

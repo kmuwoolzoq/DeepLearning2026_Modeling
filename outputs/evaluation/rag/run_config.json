@@ -1,0 +1,40 @@
+{
+  "model": "Qwen/Qwen3-4B",
+  "seed": 42,
+  "k": 10,
+  "top": 2,
+  "max_input": 4096,
+  "dtype": "torch.bfloat16",
+  "files": {
+    "rag/금융상담_최종.jsonl": "d9635f63e4e1f0b3b078f8751ab447b0328f0e766b8091a2fe42926ee77e9d8b",
+    "rag/outputs/index/manifest.json": "953db271cd11308c2af92a06b213dea3bb6ee21d6d2eba0e16b8b5ab3488af88",
+    "rag/outputs/index/cases.faiss": "6b7821f4c1d5f3af6ab539f9ed04a187cb51171acf6c366c02be07d0eb1d6639",
+    "rag/rag.py": "f808c2a543cb4f6db82e1b9228f05fa6a8e793ee3c8796f14a9dff3cc0ead0a8",
+    "data/evaluation/quantitative/finance_quantitative_130_blind_final.jsonl": "dcc9c9bef0267e4f62564621f5791b5cd548698d79db967a8ee3ef8baacaddbe",
+    "data/evaluation/qualitative/finance_qualitative_105_blind.jsonl": "fa0c7b485f667c231ba6e97ac048d21f4fb84c429e94846efdbb2df04da0d038",
+    "data/evaluation/quantitative/finance_quantitative_130_gold_final.jsonl": "1952aa2c2af3da83a156ff6d488a898b65071dc5a7d9e68b7a1a2c89a1d68941",
+    "data/evaluation/qualitative/finance_qualitative_105_gold.jsonl": "4acb0e7232b2eab888f3e48ccdb3d3dbd32450fb4acfe1934505b53df1473663",
+    "outputs/final/qwen3_4b_lora/final_adapter/adapter_model.safetensors": "76a33daa3a3ec81a70124060bdd4c8f7bc518a2708f73e91d87e06221a8e0d4b",
+    "outputs/final/qwen3_4b_lora/final_adapter/training_args.bin": "069da143207eef790c026f8600cab7128101e520cc034c4aa8f689bf6779af2c",
+    "outputs/final/qwen3_4b_lora/final_adapter/adapter_config.json": "5667825b8b8d1d9fddea085469fae94b2e03fe5e378e312667aeb1bb88271cbe"
+  },
+  "packages": {
+    "torch": "2.7.0a0+7c8ec84dab.nv25.3",
+    "transformers": "4.57.1",
+    "peft": "0.17.1",
+    "accelerate": "1.10.1",
+    "sentence-transformers": "5.7.0",
+    "faiss-cpu": "1.16.1"
+  },
+  "generation": {
+    "mcq": 256,
+    "constructed": 512,
+    "qual": 384,
+    "thinking": false,
+    "sampling": false
+  },
+  "gpu": "NVIDIA RTX A5000",
+  "gpu_limit": "10GiB",
+  "cpu_limit": "auto",
+  "retrieval_device": "cpu"
+}

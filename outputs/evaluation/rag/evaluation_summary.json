@@ -1,0 +1,15 @@
+{
+  "accuracy": {
+    "base_correct": 0.5520833333333334,
+    "finetuned_correct": 0.5729166666666666,
+    "finetuned_rag_correct": 0.59375
+  },
+  "parse_failures": {
+    "base": 0,
+    "finetuned": 0,
+    "finetuned_rag": 0
+  },
+  "mcq_count": 96,
+  "constructed_count": 34,
+  "qualitative_count": 105
+}
